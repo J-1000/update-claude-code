@@ -2,6 +2,13 @@
 
 A simple bash script to cleanly update `@anthropic-ai/claude-code` when npm gives you trouble.
 
+```bash
+rm -rf /Users/jan/.nvm/versions/node/v24.2.0/lib/node_modules/@anthropic-ai/claude-code
+
+# Install fresh
+npm install -g @anthropic-ai/claude-code
+```
+
 ## 📋 What This Does
 
 This script automates the process of updating Claude Code by:
